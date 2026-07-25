@@ -1,8 +1,12 @@
-
+import SchoolOverview from '../components/about/SchoolOverview'
+import LeadershipSection from '../components/about/LeadershipSection'
 
 const About = () => {
   return (
-    <div>About</div>
+    <div className="pt-16">
+      <SchoolOverview />
+      <LeadershipSection />
+    </div>
   )
 }
 
