@@ -1,8 +1,12 @@
-
+import GalleryHero from '../components/gallery/GalleryHero'
+import GalleryGrid from '../components/gallery/GalleryGrid'
 
 const Gallery = () => {
   return (
-    <div>Gallery</div>
+    <div className="pt-16">
+      <GalleryHero />
+      <GalleryGrid />
+    </div>
   )
 }
 
