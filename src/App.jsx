@@ -6,6 +6,8 @@ import Academics from './pages/Academics'
 import Admissions from './pages/Admissions'
 import Gallery from './pages/Gallery'
 import Contact from './pages/Contact'
+import Footer from './components/common/Footer'
+
 
 function App() {
   return (
@@ -19,6 +21,7 @@ function App() {
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
+      <Footer />
     </BrowserRouter>
   )
 }
