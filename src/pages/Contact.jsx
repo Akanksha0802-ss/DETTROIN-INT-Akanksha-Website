@@ -1,8 +1,12 @@
-
+import ContactHero from '../components/contact/ContactHero'
+import ContactSection from '../components/contact/ContactSection'
 
 const Contact = () => {
   return (
-    <div>Contact</div>
+    <div className="pt-16">
+      <ContactHero />
+      <ContactSection />
+    </div>
   )
 }
 
