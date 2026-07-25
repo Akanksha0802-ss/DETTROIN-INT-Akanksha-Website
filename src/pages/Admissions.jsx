@@ -1,8 +1,15 @@
+import AdmissionsHero from '../components/admissions/AdmissionsHero'
+import AdmissionSteps from '../components/admissions/AdmissionSteps'
+import FAQSection from '../components/admissions/FAQSection'
 
-const Admission = () => {
+const Admissions = () => {
   return (
-    <div>Admission</div>
+    <div className="pt-16">
+      <AdmissionsHero />
+      <AdmissionSteps />
+      <FAQSection />
+    </div>
   )
 }
 
-export default Admission
+export default Admissions
