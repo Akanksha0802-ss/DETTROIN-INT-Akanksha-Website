@@ -3,6 +3,7 @@ import StatsSection from '../components/home/StatsSection'
 import WelcomeSection from '../components/home/WelcomeSection'
 import ProgramsSection from '../components/home/ProgramsSection'
 import DistinguishedGuests from '../components/home/DistinguishedGuests'
+import CTASection from '../components/home/CTASection'
 const Home = () => {
   return (
     <div>
@@ -11,6 +12,7 @@ const Home = () => {
         <WelcomeSection />
         <ProgramsSection />
         <DistinguishedGuests />
+        <CTASection />
     </div>
   )
 }
